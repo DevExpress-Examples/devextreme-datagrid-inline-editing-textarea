@@ -64,7 +64,7 @@ import DxDataGrid, {
   DxPaging,
 } from 'devextreme-vue/data-grid';
 import { ArrayStore } from 'devextreme-vue/common/data';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import { employees, states } from '../services/data';
 import NotesTextAreaComponent from './NotesTextAreaComponent.vue';
 
