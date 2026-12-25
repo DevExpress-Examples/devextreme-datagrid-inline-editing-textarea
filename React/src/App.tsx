@@ -4,7 +4,7 @@ import DataGrid, {
 } from 'devextreme-react/data-grid';
 
 import { ArrayStore } from 'devextreme-react/common/data';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import { useCallback, useMemo } from 'react';
 import './App.css';
 import { employees, states } from './data';
